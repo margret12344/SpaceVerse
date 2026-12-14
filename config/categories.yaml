@@ -1,0 +1,159 @@
+
+categories:
+  solar_system:
+    name: "Solar System"
+    keywords:
+      - solar system
+      - sun
+      - mercury
+      - venus
+      - earth
+      - mars
+      - jupiter
+      - saturn
+      - uranus
+      - neptune
+      - moon
+      - lunar
+      - asteroid
+      - comet
+      - meteor
+      - planetary science
+      - planetary system
+
+  stars_and_galaxies:
+    name: "Stars and Galaxies"
+    keywords:
+      - star
+      - stars
+      - stellar
+      - galaxy
+      - galaxies
+      - milky way
+      - nebula
+      - nebulae
+      - supernova
+      - white dwarf
+      - neutron star
+      - stellar evolution
+      - star formation
+      - star cluster
+
+  black_holes:
+    name: "Black Holes"
+    keywords:
+      - black hole
+      - black holes
+      - event horizon
+      - singularity
+      - accretion disk
+      - gravitational collapse
+      - schwarzschild
+      - hawking radiation
+      - supermassive black hole
+
+  exoplanets:
+    name: "Exoplanets"
+    keywords:
+      - exoplanet
+      - exoplanets
+      - extrasolar planet
+      - extrasolar planets
+      - habitable zone
+      - planetary transit
+      - radial velocity
+      - planetary habitability
+      - biosignature
+      - planet detection
+
+  space_exploration:
+    name: "Space Exploration"
+    keywords:
+      - space exploration
+      - space mission
+      - space missions
+      - spacecraft
+      - space probe
+      - space probes
+      - space station
+      - international space station
+      - astronaut
+      - astronauts
+      - human spaceflight
+      - lunar exploration
+      - mars exploration
+      - deep space exploration
+      - space travel
+      - planetary mission
+
+  cosmology:
+    name: "Cosmology"
+    keywords:
+      - cosmology
+      - universe
+      - big bang
+      - dark matter
+      - dark energy
+      - cosmic microwave background
+      - cmb
+      - universe expansion
+      - cosmic inflation
+      - observable universe
+      - large scale structure
+      - redshift
+      - early universe
+
+  space_technology:
+    name: "Space Technology"
+    keywords:
+      - space technology
+      - rocket propulsion
+      - propulsion system
+      - launch vehicle
+      - satellite technology
+      - spacecraft design
+      - spacecraft engineering
+      - rocket engine
+      - space systems
+      - navigation system
+      - communication system
+      - space robotics
+      - thermal protection
+      - payload
+      - satellite
+
+  space_weather:
+    name: "Space Weather"
+    keywords:
+      - space weather
+      - solar wind
+      - solar flare
+      - solar flares
+      - coronal mass ejection
+      - cme
+      - geomagnetic storm
+      - geomagnetic activity
+      - magnetosphere
+      - ionosphere
+      - solar radiation
+      - radiation belt
+      - aurora
+      - solar activity
+
+  cosmic_events:
+    name: "Cosmic Events"
+    keywords:
+      - cosmic event
+      - cosmic events
+      - gamma ray burst
+      - gamma-ray burst
+      - gravitational wave
+      - gravitational waves
+      - cosmic collision
+      - stellar collision
+      - neutron star merger
+      - tidal disruption event
+      - fast radio burst
+      - frb
+      - cosmic ray
+      - cosmic rays

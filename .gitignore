@@ -1,0 +1,79 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Local data
+data/raw/*
+data/interim/*
+data/processed/*
+data/metadata/*
+
+# Keep empty directories
+!.gitkeep
+
+# ChromaDB
+vector_store/chroma/*
+!vector_store/chroma/.gitkeep
+
+# Local models
+models/*
+!models/**/
+!models/**/.gitkeep
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+backup_*/
+*.backup
+*.bak
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Data backups
+data/*_backup*/
+data/**/backup*/
+
+# Downloaded ML models
+models/**
+!models/**/
+!models/**/.gitkeep
+
+# Local vector database
+vector_store/chroma/**
+!vector_store/chroma/.gitkeep
+
+# Test runtime artifacts
+.pytest_cache/

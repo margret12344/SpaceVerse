@@ -1,0 +1,98 @@
+﻿collection_policy:
+  mode: controlled
+  respect_robots_txt: true
+  respect_terms_of_service: true
+  require_license_review: true
+  download_unknown_license: false
+  save_original_files: true
+  preserve_source_urls: true
+  preserve_attribution: true
+  deduplicate_by_hash: true
+  user_agent: "SpaceVerseAI-EducationalResearch/1.0"
+  request_delay_seconds: 2
+  max_retries: 3
+  request_timeout_seconds: 30
+
+topics:
+  - solar_system
+  - stars_and_galaxies
+  - black_holes
+  - exoplanets
+  - space_exploration
+  - cosmology
+  - space_technology
+  - space_weather
+  - cosmic_events
+
+sources:
+  - id: nasa_science
+    name: NASA Science
+    base_url: "https://science.nasa.gov/"
+    content_types:
+      - web_article
+    collection_method: web
+    enabled: true
+    license_policy: review_per_item
+
+  - id: nasa_images
+    name: NASA Image and Video Library
+    base_url: "https://images.nasa.gov/"
+    api_url: "https://images-api.nasa.gov"
+    content_types:
+      - image
+      - video_metadata
+    collection_method: official_api
+    enabled: true
+    license_policy: review_per_item
+
+  - id: nasa_ntrs
+    name: NASA Technical Reports Server
+    base_url: "https://ntrs.nasa.gov/"
+    api_url: "https://ntrs.nasa.gov/api/"
+    content_types:
+      - research_paper
+      - technical_report
+      - pdf
+    collection_method: official_api
+    enabled: true
+    license_policy: review_per_item
+
+  - id: nasa_open_apis
+    name: NASA Open APIs
+    base_url: "https://api.nasa.gov/"
+    content_types:
+      - structured_data
+    collection_method: official_api
+    enabled: true
+    license_policy: review_per_item
+
+  - id: wikimedia_commons
+    name: Wikimedia Commons
+    base_url: "https://commons.wikimedia.org/"
+    content_types:
+      - image
+      - diagram
+    collection_method: official_api
+    enabled: true
+    license_policy: require_item_license
+
+  - id: esa
+    name: European Space Agency
+    base_url: "https://www.esa.int/"
+    content_types:
+      - web_article
+      - image
+      - report
+    collection_method: web
+    enabled: true
+    license_policy: review_per_item
+
+  - id: arxiv
+    name: arXiv
+    base_url: "https://arxiv.org/"
+    content_types:
+      - research_paper
+      - paper_metadata
+    collection_method: official_api
+    enabled: true
+    license_policy: require_item_license

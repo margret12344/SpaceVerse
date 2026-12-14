@@ -1,0 +1,21 @@
+﻿app:
+  name: SpaceVerse AI
+  environment: development
+  debug: true
+
+database:
+  url: sqlite:///./spaceverse.db
+
+vector_store:
+  provider: chromadb
+  path: vector_store/chroma
+  collection_name: spaceverse_knowledge
+  distance_metric: cosine
+
+embeddings:
+  provider: fastembed
+  model_name: google/embeddinggemma-300m
+  dimensions: 768
+  query_prefix: "task: search result | query: "
+  document_prefix: "title: {title} | text: "
+

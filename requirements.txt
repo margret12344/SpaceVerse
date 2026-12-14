@@ -1,0 +1,42 @@
+
+# ==========================================
+# SpaceVerse AI - Python Dependencies
+# Python 3.11.9
+# ==========================================
+
+# Frontend
+streamlit==1.68.0
+
+# Backend
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart
+python-dotenv
+PyYAML
+requests
+httpx
+
+# Database
+SQLAlchemy==2.1.10
+
+# LLM Providers
+google-genai==3.9.0
+groq==1.7.0
+openai==3.68.0
+
+# RAG & Vector Database
+chromadb==1.5.9
+fastembed==0.9.1
+
+# Document Processing
+PyMuPDF
+pandas
+openpyxl
+pyarrow
+numpy
+
+# Voice Processing
+faster-whisper==1.2.1
+edge-tts==7.4.2

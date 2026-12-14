@@ -1,0 +1,24 @@
+﻿providers:
+  gemini:
+    enabled: true
+    model: "gemini-3.5-flash-lite"
+    priority: 1
+
+  groq:
+    enabled: true
+    model: "openai/gpt-oss-20b"
+    priority: 2
+
+  openrouter:
+    enabled: true
+    model: "nvidia/nemotron-3-ultra-550b-a55b:free"
+    priority: 3
+
+generation:
+  temperature: 0.2
+  max_tokens: 1500
+
+fallback:
+  enabled: true
+  max_retries: 1
+
